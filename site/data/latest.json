@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:41:02.267Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-04T01:58:05.466Z",
+  "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
   "chain": {
     "name": "Robinhood Chain",
     "chainId": 4663,
     "rpc": "https://rpc.mainnet.chain.robinhood.com",
-    "block": 128508754
+    "block": 129458440
   },
   "market": {
-    "priceUsd": 0.125099,
-    "priceChange24hPct": 7.38264,
-    "marketCapUsd": 83389753,
-    "fullyDilutedValueUsd": 83389753,
-    "circulatingSupplyTokens": 667354119.0014908,
+    "priceUsd": 0.109057,
+    "priceChange24hPct": -12.74282,
+    "marketCapUsd": 72768804,
+    "fullyDilutedValueUsd": 72768804,
+    "circulatingSupplyTokens": 667255290.876903,
     "totalSupplyTokens": 1000000000,
-    "volume24hUsd": 19635666,
-    "marketCapRank": 271,
-    "spotDepth2PctUsd": 89684.67511,
-    "spotBidDepth2PctUsd": 56850.080398,
-    "spotAskDepth2PctUsd": 32834.594712,
+    "volume24hUsd": 42561664,
+    "marketCapRank": 295,
+    "spotDepth2PctUsd": 93867.009724,
+    "spotBidDepth2PctUsd": 53687.584096,
+    "spotAskDepth2PctUsd": 40179.425628,
     "perpDepth2PctUsd": null,
     "perpBidDepth2PctUsd": null,
     "perpAskDepth2PctUsd": null,
     "depth2PctUsd": null,
-    "observedDepth2PctUsd": 89684.67511,
+    "observedDepth2PctUsd": 93867.009724,
     "depthCoverage": "spot_only",
-    "dexLiquidityUsd": 3893440.3599999994,
-    "dexVolume24hUsd": 8463065.02,
+    "dexLiquidityUsd": 3714508.96,
+    "dexVolume24hUsd": 12823462.549999999,
     "dexPairCount": 30,
     "fundingRatePct": null,
     "openInterestTokens": null,
@@ -37,37 +37,30 @@
     "liquidations24hUsd": null
   },
   "revenue": {
-    "protocolRevenue7dUsd": 123261,
-    "protocolRevenue30dUsd": 656851,
-    "previousProtocolRevenue7dUsd": 113186,
-    "previousProtocolRevenue30dUsd": 1949639,
-    "fees7dUsd": 980594,
-    "fees30dUsd": 4535632,
-    "creatorRevenue7dUsd": 857333,
-    "creatorRevenue30dUsd": 3878781,
-    "holderRevenue30dUsd": 495967,
-    "v1Revenue7dUsd": 7580,
-    "v1Revenue30dUsd": 44039,
-    "v2Revenue7dUsd": 115681,
-    "v2Revenue30dUsd": 612812,
-    "v1HolderRevenue30dUsd": 495967,
+    "protocolRevenue7dUsd": 112225,
+    "protocolRevenue30dUsd": 621984,
+    "previousProtocolRevenue7dUsd": 110480,
+    "previousProtocolRevenue30dUsd": 1849301,
+    "fees7dUsd": 843586,
+    "fees30dUsd": 4311406,
+    "creatorRevenue7dUsd": 731361,
+    "creatorRevenue30dUsd": 3689422,
+    "holderRevenue30dUsd": 446011,
+    "v1Revenue7dUsd": 9080,
+    "v1Revenue30dUsd": 43884,
+    "v2Revenue7dUsd": 103145,
+    "v2Revenue30dUsd": 578100,
+    "v1HolderRevenue30dUsd": 446011,
     "v2HolderRevenue30dUsd": null,
-    "v2RevenueShare30dPct": 93.29543534226178,
+    "v2RevenueShare30dPct": 92.94451304213614,
     "cumulativeProtocolRevenueUsd": null,
     "cumulativeCreatorEarningsUsd": null,
-    "annualizedProtocolRevenueYieldPct": 9.452254883162924,
-    "annualizedHolderRevenueYieldPct": 7.137092731285581,
-    "marketCapToAnnualizedProtocolRevenue": 10.579486189917247,
-    "marketCapToAnnualizedHolderRevenue": 14.011307371928643,
-    "holderCaptureToProtocolRevenuePct": 75.50677398679457,
+    "annualizedProtocolRevenueYieldPct": 10.256878758100793,
+    "annualizedHolderRevenueYieldPct": 7.354981401095998,
+    "marketCapToAnnualizedProtocolRevenue": 9.749554650923496,
+    "marketCapToAnnualizedHolderRevenue": 13.596227447305111,
+    "holderCaptureToProtocolRevenuePct": 71.70779312651129,
     "series": [
-      {
-        "date": "2026-09-04",
-        "v1RevenueUsd": 57306,
-        "v2RevenueUsd": 1788459,
-        "v1FeesUsd": 299539,
-        "v2FeesUsd": 8750574
-      },
       {
         "date": "2026-09-05",
         "v1RevenueUsd": 73759,
@@ -686,16 +679,25 @@
       },
       {
         "date": "2026-12-02",
-        "v2RevenueUsd": 11939,
-        "v2FeesUsd": 93241
+        "v1RevenueUsd": 799,
+        "v2RevenueUsd": 11849,
+        "v1FeesUsd": 4903,
+        "v2FeesUsd": 93407
+      },
+      {
+        "date": "2026-12-03",
+        "v1RevenueUsd": 1660,
+        "v2RevenueUsd": 14147,
+        "v1FeesUsd": 10167,
+        "v2FeesUsd": 99493
       }
     ]
   },
   "capture": {
-    "deadBalanceTokens": 332648465.7771672,
-    "deadBalancePct": 33.264846577716725,
-    "deadBalanceDeltaTokens": 106817.16264796257,
-    "deadBalanceDeltaUsd": 13362.720230097468,
+    "deadBalanceTokens": 332751784.32744753,
+    "deadBalancePct": 33.27517843274475,
+    "deadBalanceDeltaTokens": 103318.55028033257,
+    "deadBalanceDeltaUsd": 11267.61113792223,
     "attributedBuyback30dUsd": null,
     "pendingBuybackUsd": null,
     "pendingBuybackToRevenue30dPct": null,
@@ -706,7 +708,7 @@
   },
   "activity": {
     "ponsLaunches24h": null,
-    "poolsLaunches24h": 3,
+    "poolsLaunches24h": 1,
     "ponsIssuanceShareProvisionalPct": null,
     "issuanceShareQuality": "missing",
     "launchesAllTime": null,
@@ -731,29 +733,7 @@
     "top10ConcentrationPct": null,
     "top50ConcentrationPct": null,
     "exchangeNetflow24hTokens": null,
-    "largeTransfers": [
-      {
-        "blockNumber": 128498389,
-        "txHash": "0xf4fcac8c1dcf54eb31bc6a4bb0d9fdf18bce812be7b3345918f73b5dd253a76f",
-        "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
-        "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
-        "amountTokens": 4790271.97633117
-      },
-      {
-        "blockNumber": 128498389,
-        "txHash": "0xf4fcac8c1dcf54eb31bc6a4bb0d9fdf18bce812be7b3345918f73b5dd253a76f",
-        "from": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d",
-        "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
-        "amountTokens": 4790271.97633117
-      },
-      {
-        "blockNumber": 128498389,
-        "txHash": "0xf4fcac8c1dcf54eb31bc6a4bb0d9fdf18bce812be7b3345918f73b5dd253a76f",
-        "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
-        "to": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d",
-        "amountTokens": 4789508.23320109
-      }
-    ],
+    "largeTransfers": [],
     "largeTransferScanBlocks": 12001,
     "largeTransferQuality": "partial"
   },
@@ -780,8 +760,8 @@
       "label": "DexScreener",
       "url": "https://api.dexscreener.com/latest/dex/tokens/0x39dBED3a2bd333467115dE45665cC57F813C4571",
       "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 147,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 131,
       "note": null
     },
     {
@@ -789,8 +769,8 @@
       "label": "Binance Futures depth",
       "url": "https://fapi.binance.com/fapi/v1/depth?symbol=PONSUSDT&limit=1000",
       "status": "failed",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 231,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 181,
       "note": "HTTP 451"
     },
     {
@@ -798,17 +778,8 @@
       "label": "Binance Futures premium",
       "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=PONSUSDT",
       "status": "failed",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 231,
-      "note": "HTTP 451"
-    },
-    {
-      "key": "binance_oi",
-      "label": "Binance Futures open interest",
-      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=PONSUSDT",
-      "status": "failed",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 323,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 180,
       "note": "HTTP 451"
     },
     {
@@ -816,80 +787,26 @@
       "label": "CoinGecko",
       "url": "https://api.coingecko.com/api/v3/coins/pons",
       "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 387,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 204,
       "note": null
     },
     {
-      "key": "kucoin_depth",
-      "label": "KuCoin spot depth",
-      "url": "https://api.kucoin.com/api/v1/market/orderbook/level2_100?symbol=PONS-USDT",
-      "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 464,
-      "note": null
-    },
-    {
-      "key": "pons_buyback",
-      "label": "Pons Buyback Status",
-      "url": "https://www.ponsfamily.com/api/pons-buyback-status?v=buyback-v1",
+      "key": "binance_oi",
+      "label": "Binance Futures open interest",
+      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=PONSUSDT",
       "status": "failed",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 591,
-      "note": "HTTP 403"
-    },
-    {
-      "key": "pons_analytics",
-      "label": "Pons Analytics",
-      "url": "https://www.ponsfamily.com/api/pons-analytics?v=dune-v2",
-      "status": "failed",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 650,
-      "note": "HTTP 403"
-    },
-    {
-      "key": "robinhood_rpc",
-      "label": "Robinhood Chain RPC",
-      "url": "https://rpc.mainnet.chain.robinhood.com",
-      "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 611,
-      "note": null
-    },
-    {
-      "key": "llama_pons-v1_dailyRevenue",
-      "label": "DefiLlama pons-v1 dailyRevenue",
-      "url": "https://api.llama.fi/summary/fees/pons-v1?dataType=dailyRevenue",
-      "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 1073,
-      "note": null
-    },
-    {
-      "key": "llama_pons-v2_dailyFees",
-      "label": "DefiLlama pons-v2 dailyFees",
-      "url": "https://api.llama.fi/summary/fees/pons-v2?dataType=dailyFees",
-      "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 1079,
-      "note": null
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 200,
+      "note": "HTTP 451"
     },
     {
       "key": "llama_pons-v1_dailyFees",
       "label": "DefiLlama pons-v1 dailyFees",
       "url": "https://api.llama.fi/summary/fees/pons-v1?dataType=dailyFees",
       "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 1106,
-      "note": null
-    },
-    {
-      "key": "llama_pons-v2_dailyRevenue",
-      "label": "DefiLlama pons-v2 dailyRevenue",
-      "url": "https://api.llama.fi/summary/fees/pons-v2?dataType=dailyRevenue",
-      "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 1172,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 331,
       "note": null
     },
     {
@@ -897,8 +814,71 @@
       "label": "DefiLlama pons-v1 dailyHoldersRevenue",
       "url": "https://api.llama.fi/summary/fees/pons-v1?dataType=dailyHoldersRevenue",
       "status": "current",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
-      "latencyMs": 1213,
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 334,
+      "note": null
+    },
+    {
+      "key": "llama_pons-v2_dailyRevenue",
+      "label": "DefiLlama pons-v2 dailyRevenue",
+      "url": "https://api.llama.fi/summary/fees/pons-v2?dataType=dailyRevenue",
+      "status": "current",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 336,
+      "note": null
+    },
+    {
+      "key": "llama_pons-v2_dailyFees",
+      "label": "DefiLlama pons-v2 dailyFees",
+      "url": "https://api.llama.fi/summary/fees/pons-v2?dataType=dailyFees",
+      "status": "current",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 347,
+      "note": null
+    },
+    {
+      "key": "kucoin_depth",
+      "label": "KuCoin spot depth",
+      "url": "https://api.kucoin.com/api/v1/market/orderbook/level2_100?symbol=PONS-USDT",
+      "status": "current",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 431,
+      "note": null
+    },
+    {
+      "key": "llama_pons-v1_dailyRevenue",
+      "label": "DefiLlama pons-v1 dailyRevenue",
+      "url": "https://api.llama.fi/summary/fees/pons-v1?dataType=dailyRevenue",
+      "status": "current",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 472,
+      "note": null
+    },
+    {
+      "key": "pons_analytics",
+      "label": "Pons Analytics",
+      "url": "https://www.ponsfamily.com/api/pons-analytics?v=dune-v2",
+      "status": "failed",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 685,
+      "note": "HTTP 403"
+    },
+    {
+      "key": "pons_buyback",
+      "label": "Pons Buyback Status",
+      "url": "https://www.ponsfamily.com/api/pons-buyback-status?v=buyback-v1",
+      "status": "failed",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 512,
+      "note": "HTTP 403"
+    },
+    {
+      "key": "robinhood_rpc",
+      "label": "Robinhood Chain RPC",
+      "url": "https://rpc.mainnet.chain.robinhood.com",
+      "status": "current",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
+      "latencyMs": 524,
       "note": null
     },
     {
@@ -906,7 +886,7 @@
       "label": "Pons V2 holder revenue",
       "url": "https://defillama.com/protocol/pons-v2",
       "status": "not_applicable",
-      "checkedAt": "2026-12-02T22:41:02.267Z",
+      "checkedAt": "2026-12-04T01:58:05.466Z",
       "latencyMs": null,
       "note": "V2 当前没有 PONS holder-revenue 序列；V2 回购目标是各发行项目代币。"
     }
@@ -927,10 +907,10 @@
         "state": "unknown",
         "label": "价值捕获",
         "reasons": [
-          "7日协议收入环比增加 8.9%",
-          "30日协议收入较前窗减少 66.3%",
+          "7日协议收入环比增加 1.6%",
+          "30日协议收入较前窗减少 66.4%",
           "尚无可归因到协议路径的 PONS 回购金额",
-          "死地址较上次增加 106,817 PONS，但归因仍待验证"
+          "死地址较上次增加 103,319 PONS，但归因仍待验证"
         ]
       },
       "retention": {
@@ -951,7 +931,7 @@
         "state": "unknown",
         "label": "流动性",
         "reasons": [
-          "仅部分市场可用，已观察深度约 $89,685，不据此触发硬阈值",
+          "仅部分市场可用，已观察深度约 $93,867，不据此触发硬阈值",
           "需要次日快照与项目集中度数据才能判断改善"
         ]
       }

@@ -19904,5 +19904,177 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-04T01:58:05.466Z",
+    "market": {
+      "priceUsd": 0.109057,
+      "priceChange24hPct": -12.74282,
+      "marketCapUsd": 72768804,
+      "fullyDilutedValueUsd": 72768804,
+      "circulatingSupplyTokens": 667255290.876903,
+      "totalSupplyTokens": 1000000000,
+      "volume24hUsd": 42561664,
+      "marketCapRank": 295,
+      "spotDepth2PctUsd": 93867.009724,
+      "spotBidDepth2PctUsd": 53687.584096,
+      "spotAskDepth2PctUsd": 40179.425628,
+      "perpDepth2PctUsd": null,
+      "perpBidDepth2PctUsd": null,
+      "perpAskDepth2PctUsd": null,
+      "depth2PctUsd": null,
+      "observedDepth2PctUsd": 93867.009724,
+      "depthCoverage": "spot_only",
+      "dexLiquidityUsd": 3714508.96,
+      "dexVolume24hUsd": 12823462.549999999,
+      "dexPairCount": 30,
+      "fundingRatePct": null,
+      "openInterestTokens": null,
+      "openInterestUsd": null,
+      "basisPct": null,
+      "liquidations24hUsd": null
+    },
+    "revenue": {
+      "protocolRevenue7dUsd": 112225,
+      "protocolRevenue30dUsd": 621984,
+      "previousProtocolRevenue7dUsd": 110480,
+      "previousProtocolRevenue30dUsd": 1849301,
+      "fees7dUsd": 843586,
+      "fees30dUsd": 4311406,
+      "creatorRevenue7dUsd": 731361,
+      "creatorRevenue30dUsd": 3689422,
+      "holderRevenue30dUsd": 446011,
+      "v1Revenue7dUsd": 9080,
+      "v1Revenue30dUsd": 43884,
+      "v2Revenue7dUsd": 103145,
+      "v2Revenue30dUsd": 578100,
+      "v1HolderRevenue30dUsd": 446011,
+      "v2HolderRevenue30dUsd": null,
+      "v2RevenueShare30dPct": 92.94451304213614,
+      "cumulativeProtocolRevenueUsd": null,
+      "cumulativeCreatorEarningsUsd": null,
+      "annualizedProtocolRevenueYieldPct": 10.256878758100793,
+      "annualizedHolderRevenueYieldPct": 7.354981401095998,
+      "marketCapToAnnualizedProtocolRevenue": 9.749554650923496,
+      "marketCapToAnnualizedHolderRevenue": 13.596227447305111,
+      "holderCaptureToProtocolRevenuePct": 71.70779312651129
+    },
+    "capture": {
+      "deadBalanceTokens": 332751784.32744753,
+      "deadBalancePct": 33.27517843274475,
+      "deadBalanceDeltaTokens": 103318.55028033257,
+      "deadBalanceDeltaUsd": 11267.61113792223,
+      "attributedBuyback30dUsd": null,
+      "pendingBuybackUsd": null,
+      "pendingBuybackToRevenue30dPct": null,
+      "splitterValueUsd": null,
+      "intakeValueUsd": null,
+      "escrowValueUsd": null,
+      "note": "死地址增量仅表示通缩变化；完成交易路径归因前不计为协议回购。"
+    },
+    "activity": {
+      "ponsLaunches24h": null,
+      "poolsLaunches24h": 1,
+      "ponsIssuanceShareProvisionalPct": null,
+      "issuanceShareQuality": "missing",
+      "launchesAllTime": null,
+      "volumeAllTimeUsd": null,
+      "curveVolume30dUsd": null,
+      "postGraduationVolume30dUsd": null,
+      "ponsTradeShare30dPct": null,
+      "poolsTradeShare30dPct": null
+    },
+    "retention": {
+      "uniqueCreators30d": null,
+      "uniqueCreatorsAllTime": null,
+      "creatorRepeatRate30dPct": null,
+      "graduationRate30dPct": null,
+      "graduatedProjectD7RetentionPct": null,
+      "top10ProjectVolumeSharePct": null,
+      "botVolumeSharePct": null,
+      "newUserShare30dPct": null
+    },
+    "holders": {
+      "holderCount": null,
+      "top10ConcentrationPct": null,
+      "top50ConcentrationPct": null,
+      "exchangeNetflow24hTokens": null,
+      "largeTransfers": [],
+      "largeTransferScanBlocks": 12001,
+      "largeTransferQuality": "partial"
+    },
+    "security": {
+      "factoryOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "hookOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "sweepOperator": "0xa1018c1d9655292a2de0f7dea9a0f848eaa8ca83",
+      "feePolicy": {
+        "protocolFeeRecipient": "0x31ea5b453a6cd60f36203830de046ff32dec2cdb",
+        "protocolFeeShareBps": 3000,
+        "buybackBurnBps": 5000,
+        "hookFeeBps": 100,
+        "maxInternalPriceImpactBps": 300
+      },
+      "auditStatus": "未发现官方正式审计报告",
+      "auditReviewedAt": "2026-09-07",
+      "auditEvidenceUrl": "https://github.com/ponsdotdev/ponsfamily",
+      "regionStatus": "需要逐地区法律复核；站点可访问性不代表合规可用",
+      "regionEvidenceUrl": "https://docs.ponsfamily.com/"
+    },
+    "decision": {
+      "status": "event_watch",
+      "label": "事件驱动观察",
+      "coveragePct": 50,
+      "coveredRequiredMetrics": 8,
+      "totalRequiredMetrics": 16,
+      "dimensions": {
+        "valueCapture": {
+          "state": "unknown",
+          "label": "价值捕获",
+          "reasons": [
+            "7日协议收入环比增加 1.6%",
+            "30日协议收入较前窗减少 66.4%",
+            "尚无可归因到协议路径的 PONS 回购金额",
+            "死地址较上次增加 103,319 PONS，但归因仍待验证"
+          ]
+        },
+        "retention": {
+          "state": "unknown",
+          "label": "留存与质量",
+          "reasons": [
+            "creator 复发、毕业 D7 留存或项目集中度仍缺实时可比数据"
+          ]
+        },
+        "security": {
+          "state": "not_improving",
+          "label": "安全与治理",
+          "reasons": [
+            "权限地址稳定，但仍未发现官方正式审计报告"
+          ]
+        },
+        "liquidity": {
+          "state": "unknown",
+          "label": "流动性",
+          "reasons": [
+            "仅部分市场可用，已观察深度约 $93,867，不据此触发硬阈值",
+            "需要次日快照与项目集中度数据才能判断改善"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "severity": "high",
+          "code": "V2_CAPTURE_GAP",
+          "title": "V2 增长没有直接回流 PONS",
+          "detail": "V2 已贡献多数协议收入，但当前未观察到 V2 对 PONS 持有人的直接收入。"
+        },
+        {
+          "severity": "medium",
+          "code": "LOW_COVERAGE",
+          "title": "关键指标覆盖不足",
+          "detail": "当前覆盖 50%，未达到升级阈值。"
+        }
+      ]
+    }
   }
 ]
