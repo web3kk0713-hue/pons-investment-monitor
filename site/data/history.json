@@ -25039,5 +25039,318 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-27",
+    "generatedAt": "2026-12-27T07:07:26.157Z",
+    "market": {
+      "priceUsd": 0.122182,
+      "priceChange24hPct": -8.42871,
+      "marketCapUsd": 81315971,
+      "fullyDilutedValueUsd": 81315971,
+      "circulatingSupplyTokens": 665577052.640274,
+      "totalSupplyTokens": 1000000000,
+      "volume24hUsd": 11716118,
+      "marketCapRank": 260,
+      "spotDepth2PctUsd": 1739.5772589999997,
+      "spotBidDepth2PctUsd": 859.3451409999999,
+      "spotAskDepth2PctUsd": 880.2321179999999,
+      "perpDepth2PctUsd": null,
+      "perpBidDepth2PctUsd": null,
+      "perpAskDepth2PctUsd": null,
+      "depth2PctUsd": null,
+      "observedDepth2PctUsd": 1739.5772589999997,
+      "depthCoverage": "spot_only",
+      "dexLiquidityUsd": 3592441.1099999985,
+      "dexVolume24hUsd": 4936309.000000002,
+      "dexPairCount": 30,
+      "fundingRatePct": null,
+      "openInterestTokens": null,
+      "openInterestUsd": null,
+      "basisPct": null,
+      "liquidations24hUsd": null
+    },
+    "revenue": {
+      "protocolRevenue7dUsd": 53503,
+      "protocolRevenue30dUsd": 330390,
+      "previousProtocolRevenue7dUsd": 62518,
+      "previousProtocolRevenue30dUsd": 746392,
+      "fees7dUsd": 314138,
+      "fees30dUsd": 2160714,
+      "creatorRevenue7dUsd": 260635,
+      "creatorRevenue30dUsd": 1830324,
+      "holderRevenue30dUsd": 273843,
+      "v1Revenue7dUsd": 3940,
+      "v1Revenue30dUsd": 26988,
+      "v2Revenue7dUsd": 49563,
+      "v2Revenue30dUsd": 303402,
+      "v1HolderRevenue30dUsd": 273843,
+      "v2HolderRevenue30dUsd": null,
+      "v2RevenueShare30dPct": 91.83147189684918,
+      "cumulativeProtocolRevenueUsd": null,
+      "cumulativeCreatorEarningsUsd": null,
+      "annualizedProtocolRevenueYieldPct": 4.875647368215033,
+      "annualizedHolderRevenueYieldPct": 4.0411692310727005,
+      "marketCapToAnnualizedProtocolRevenue": 20.51009690567713,
+      "marketCapToAnnualizedHolderRevenue": 24.74531361643959,
+      "holderCaptureToProtocolRevenuePct": 82.88477254154182
+    },
+    "capture": {
+      "deadBalanceTokens": 334433713.3185149,
+      "deadBalancePct": 33.44337133185149,
+      "deadBalanceDeltaTokens": 238933.16491532326,
+      "deadBalanceDeltaUsd": 29193.331955684025,
+      "attributedBuyback30dUsd": null,
+      "pendingBuybackUsd": null,
+      "pendingBuybackToRevenue30dPct": null,
+      "splitterValueUsd": null,
+      "intakeValueUsd": null,
+      "escrowValueUsd": null,
+      "note": "死地址增量仅表示通缩变化；完成交易路径归因前不计为协议回购。"
+    },
+    "activity": {
+      "ponsLaunches24h": null,
+      "poolsLaunches24h": 3,
+      "ponsIssuanceShareProvisionalPct": null,
+      "issuanceShareQuality": "missing",
+      "launchesAllTime": null,
+      "volumeAllTimeUsd": null,
+      "curveVolume30dUsd": null,
+      "postGraduationVolume30dUsd": null,
+      "ponsTradeShare30dPct": null,
+      "poolsTradeShare30dPct": null
+    },
+    "retention": {
+      "uniqueCreators30d": null,
+      "uniqueCreatorsAllTime": null,
+      "creatorRepeatRate30dPct": null,
+      "graduationRate30dPct": null,
+      "graduatedProjectD7RetentionPct": null,
+      "top10ProjectVolumeSharePct": null,
+      "botVolumeSharePct": null,
+      "newUserShare30dPct": null
+    },
+    "holders": {
+      "holderCount": null,
+      "top10ConcentrationPct": null,
+      "top50ConcentrationPct": null,
+      "exchangeNetflow24hTokens": null,
+      "largeTransfers": [
+        {
+          "blockNumber": 147522638,
+          "txHash": "0x2d5b4c6dd24b277aee8640c0fc1f389454b88b97e6db992b5ea91db4f8fe58ac",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4039129.26004811
+        },
+        {
+          "blockNumber": 147522638,
+          "txHash": "0x2d5b4c6dd24b277aee8640c0fc1f389454b88b97e6db992b5ea91db4f8fe58ac",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4038983.60395895
+        },
+        {
+          "blockNumber": 147531608,
+          "txHash": "0x7040ec4424e1330750a88760523b1d5a5b5fa03aa3fa7f7ce60c7758c3c86e1a",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4031675.12285615
+        },
+        {
+          "blockNumber": 147531916,
+          "txHash": "0xb63d80c7f15acb0733050fa157ca02d36985eccbbefd49d83703dc2278c450ae",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4031659.55547953
+        },
+        {
+          "blockNumber": 147531608,
+          "txHash": "0x7040ec4424e1330750a88760523b1d5a5b5fa03aa3fa7f7ce60c7758c3c86e1a",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4031549.70125461
+        },
+        {
+          "blockNumber": 147531916,
+          "txHash": "0xb63d80c7f15acb0733050fa157ca02d36985eccbbefd49d83703dc2278c450ae",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4031325.22564005
+        },
+        {
+          "blockNumber": 147527568,
+          "txHash": "0xc8f0653a13674d58ffd8dcc68f49f0a9e881dd2790ea1b90f2381aa35847836b",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4028698.6796652
+        },
+        {
+          "blockNumber": 147527568,
+          "txHash": "0xc8f0653a13674d58ffd8dcc68f49f0a9e881dd2790ea1b90f2381aa35847836b",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4028573.44563337
+        },
+        {
+          "blockNumber": 147523847,
+          "txHash": "0x1f2aa572f6a3eef54a011924f4683d827e5e1852b355377a286be8c6360ca3b2",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4026947.37363698
+        },
+        {
+          "blockNumber": 147524891,
+          "txHash": "0x49bdfb1bb1bbd82997eca4819031dcbb728ac9daaca28460ce609aabc6439d47",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4026725.9049409
+        },
+        {
+          "blockNumber": 147526130,
+          "txHash": "0xad5bbb6b5673049b3a079b5480175669a8e54ce10736eabcfe32141810232e3f",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4026686.07583224
+        },
+        {
+          "blockNumber": 147524891,
+          "txHash": "0x49bdfb1bb1bbd82997eca4819031dcbb728ac9daaca28460ce609aabc6439d47",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4026599.4158417
+        },
+        {
+          "blockNumber": 147526130,
+          "txHash": "0xad5bbb6b5673049b3a079b5480175669a8e54ce10736eabcfe32141810232e3f",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4026350.89003738
+        },
+        {
+          "blockNumber": 147523847,
+          "txHash": "0x1f2aa572f6a3eef54a011924f4683d827e5e1852b355377a286be8c6360ca3b2",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4025161.96235851
+        },
+        {
+          "blockNumber": 147529965,
+          "txHash": "0x31171488edb748fa82dac453dcfca2c7bcfbf33dfd2554d4016cfe724a8acc03",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4023133.32392697
+        },
+        {
+          "blockNumber": 147529965,
+          "txHash": "0x31171488edb748fa82dac453dcfca2c7bcfbf33dfd2554d4016cfe724a8acc03",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4021347.92601375
+        },
+        {
+          "blockNumber": 147528879,
+          "txHash": "0x77a3c879c68d9addff779f5dd8557caa9aa0f8b1954b729ba6fea746f259e1bf",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3140727.21503098
+        },
+        {
+          "blockNumber": 147528879,
+          "txHash": "0x77a3c879c68d9addff779f5dd8557caa9aa0f8b1954b729ba6fea746f259e1bf",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3140581.9271517
+        },
+        {
+          "blockNumber": 147530378,
+          "txHash": "0x93fa4333d5ac7ddf118df5c5a67c0f141f9ae30e693a2b79216f6373e7694c6b",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3139188.19048737
+        },
+        {
+          "blockNumber": 147530378,
+          "txHash": "0x93fa4333d5ac7ddf118df5c5a67c0f141f9ae30e693a2b79216f6373e7694c6b",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3139062.42880763
+        }
+      ],
+      "largeTransferScanBlocks": 12001,
+      "largeTransferQuality": "partial"
+    },
+    "security": {
+      "factoryOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "hookOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "sweepOperator": "0xa1018c1d9655292a2de0f7dea9a0f848eaa8ca83",
+      "feePolicy": {
+        "protocolFeeRecipient": "0x31ea5b453a6cd60f36203830de046ff32dec2cdb",
+        "protocolFeeShareBps": 3000,
+        "buybackBurnBps": 5000,
+        "hookFeeBps": 100,
+        "maxInternalPriceImpactBps": 300
+      },
+      "auditStatus": "未发现官方正式审计报告",
+      "auditReviewedAt": "2026-09-07",
+      "auditEvidenceUrl": "https://github.com/ponsdotdev/ponsfamily",
+      "regionStatus": "需要逐地区法律复核；站点可访问性不代表合规可用",
+      "regionEvidenceUrl": "https://docs.ponsfamily.com/"
+    },
+    "decision": {
+      "status": "event_watch",
+      "label": "事件驱动观察",
+      "coveragePct": 50,
+      "coveredRequiredMetrics": 8,
+      "totalRequiredMetrics": 16,
+      "dimensions": {
+        "valueCapture": {
+          "state": "unknown",
+          "label": "价值捕获",
+          "reasons": [
+            "7日协议收入环比减少 14.4%",
+            "30日协议收入较前窗减少 55.7%",
+            "尚无可归因到协议路径的 PONS 回购金额",
+            "死地址较上次增加 238,933 PONS，但归因仍待验证"
+          ]
+        },
+        "retention": {
+          "state": "unknown",
+          "label": "留存与质量",
+          "reasons": [
+            "creator 复发、毕业 D7 留存或项目集中度仍缺实时可比数据"
+          ]
+        },
+        "security": {
+          "state": "not_improving",
+          "label": "安全与治理",
+          "reasons": [
+            "权限地址稳定，但仍未发现官方正式审计报告"
+          ]
+        },
+        "liquidity": {
+          "state": "unknown",
+          "label": "流动性",
+          "reasons": [
+            "仅部分市场可用，已观察深度约 $1,740，不据此触发硬阈值",
+            "需要次日快照与项目集中度数据才能判断改善"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "severity": "high",
+          "code": "V2_CAPTURE_GAP",
+          "title": "V2 增长没有直接回流 PONS",
+          "detail": "V2 已贡献多数协议收入，但当前未观察到 V2 对 PONS 持有人的直接收入。"
+        },
+        {
+          "severity": "medium",
+          "code": "LOW_COVERAGE",
+          "title": "关键指标覆盖不足",
+          "detail": "当前覆盖 50%，未达到升级阈值。"
+        }
+      ]
+    }
   }
 ]
