@@ -25352,5 +25352,283 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T08:01:24.312Z",
+    "market": {
+      "priceUsd": 0.113151,
+      "priceChange24hPct": -7.65683,
+      "marketCapUsd": 75262395,
+      "fullyDilutedValueUsd": 75262395,
+      "circulatingSupplyTokens": 665319506.2984501,
+      "totalSupplyTokens": 1000000000,
+      "volume24hUsd": 12528767,
+      "marketCapRank": 275,
+      "spotDepth2PctUsd": 1655.5051010000002,
+      "spotBidDepth2PctUsd": 217.38327700000002,
+      "spotAskDepth2PctUsd": 1438.121824,
+      "perpDepth2PctUsd": null,
+      "perpBidDepth2PctUsd": null,
+      "perpAskDepth2PctUsd": null,
+      "depth2PctUsd": null,
+      "observedDepth2PctUsd": 1655.5051010000002,
+      "depthCoverage": "spot_only",
+      "dexLiquidityUsd": 3315600.3699999996,
+      "dexVolume24hUsd": 6136603.760000002,
+      "dexPairCount": 30,
+      "fundingRatePct": null,
+      "openInterestTokens": null,
+      "openInterestUsd": null,
+      "basisPct": null,
+      "liquidations24hUsd": null
+    },
+    "revenue": {
+      "protocolRevenue7dUsd": 51439,
+      "protocolRevenue30dUsd": 313737,
+      "previousProtocolRevenue7dUsd": 60722,
+      "previousProtocolRevenue30dUsd": 699558,
+      "fees7dUsd": 297401,
+      "fees30dUsd": 2016945,
+      "creatorRevenue7dUsd": 245962,
+      "creatorRevenue30dUsd": 1703208,
+      "holderRevenue30dUsd": 291975,
+      "v1Revenue7dUsd": 3694,
+      "v1Revenue30dUsd": 26224,
+      "v2Revenue7dUsd": 47745,
+      "v2Revenue30dUsd": 287513,
+      "v1HolderRevenue30dUsd": 291975,
+      "v2HolderRevenue30dUsd": null,
+      "v2RevenueShare30dPct": 91.6414066558933,
+      "cumulativeProtocolRevenueUsd": null,
+      "cumulativeCreatorEarningsUsd": null,
+      "annualizedProtocolRevenueYieldPct": 5.002290984760716,
+      "annualizedHolderRevenueYieldPct": 4.655312922210355,
+      "marketCapToAnnualizedProtocolRevenue": 19.990840257923036,
+      "marketCapToAnnualizedHolderRevenue": 21.48083311927391,
+      "holderCaptureToProtocolRevenuePct": 93.0636169785521
+    },
+    "capture": {
+      "deadBalanceTokens": 334691733.3879833,
+      "deadBalancePct": 33.46917333879833,
+      "deadBalanceDeltaTokens": 258020.06946843863,
+      "deadBalanceDeltaUsd": 29195.2288804233,
+      "attributedBuyback30dUsd": null,
+      "pendingBuybackUsd": null,
+      "pendingBuybackToRevenue30dPct": null,
+      "splitterValueUsd": null,
+      "intakeValueUsd": null,
+      "escrowValueUsd": null,
+      "note": "死地址增量仅表示通缩变化；完成交易路径归因前不计为协议回购。"
+    },
+    "activity": {
+      "ponsLaunches24h": null,
+      "poolsLaunches24h": 0,
+      "ponsIssuanceShareProvisionalPct": null,
+      "issuanceShareQuality": "missing",
+      "launchesAllTime": null,
+      "volumeAllTimeUsd": null,
+      "curveVolume30dUsd": null,
+      "postGraduationVolume30dUsd": null,
+      "ponsTradeShare30dPct": null,
+      "poolsTradeShare30dPct": null
+    },
+    "retention": {
+      "uniqueCreators30d": null,
+      "uniqueCreatorsAllTime": null,
+      "creatorRepeatRate30dPct": null,
+      "graduationRate30dPct": null,
+      "graduatedProjectD7RetentionPct": null,
+      "top10ProjectVolumeSharePct": null,
+      "botVolumeSharePct": null,
+      "newUserShare30dPct": null
+    },
+    "holders": {
+      "holderCount": null,
+      "top10ConcentrationPct": null,
+      "top50ConcentrationPct": null,
+      "exchangeNetflow24hTokens": null,
+      "largeTransfers": [
+        {
+          "blockNumber": 148206429,
+          "txHash": "0x72405b61c45dfbc179f8b5d42772fe8afe9c50595c93c2a9bbb6b1a8dfd3e219",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4328194.6233183
+        },
+        {
+          "blockNumber": 148206429,
+          "txHash": "0x72405b61c45dfbc179f8b5d42772fe8afe9c50595c93c2a9bbb6b1a8dfd3e219",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4328063.10671454
+        },
+        {
+          "blockNumber": 148206203,
+          "txHash": "0xb132ba999e4e116be4b1978a8105dc586bb88ba4efd11116fb62ca5f2450b265",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4327781.80540102
+        },
+        {
+          "blockNumber": 148206203,
+          "txHash": "0xb132ba999e4e116be4b1978a8105dc586bb88ba4efd11116fb62ca5f2450b265",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4327421.636251
+        },
+        {
+          "blockNumber": 148211909,
+          "txHash": "0x652b7e59bcb7791626291d8b9b9a75843c34107f7d29e4eab09971e9aec1158b",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 4308626.46251904
+        },
+        {
+          "blockNumber": 148211909,
+          "txHash": "0x652b7e59bcb7791626291d8b9b9a75843c34107f7d29e4eab09971e9aec1158b",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 4306773.90328734
+        },
+        {
+          "blockNumber": 148208936,
+          "txHash": "0x4a7f92ae5369a6954f93fdd71d79c18094bc8ff329816ab0c5cb64a145594dec",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3997761.13446751
+        },
+        {
+          "blockNumber": 148208936,
+          "txHash": "0x4a7f92ae5369a6954f93fdd71d79c18094bc8ff329816ab0c5cb64a145594dec",
+          "from": "0xcbc751e466f417203d7dc9679d5f65d49faa7c9f",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3997761.13446751
+        },
+        {
+          "blockNumber": 148208936,
+          "txHash": "0x4a7f92ae5369a6954f93fdd71d79c18094bc8ff329816ab0c5cb64a145594dec",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0xcbc751e466f417203d7dc9679d5f65d49faa7c9f",
+          "amountTokens": 3997629.94130757
+        },
+        {
+          "blockNumber": 148201980,
+          "txHash": "0x4f956d78544761763be9d9b7c44ee125f9614ac1bbc27ae0b45755947b4de2bc",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3788839.43792395
+        },
+        {
+          "blockNumber": 148201980,
+          "txHash": "0x4f956d78544761763be9d9b7c44ee125f9614ac1bbc27ae0b45755947b4de2bc",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3788686.69874772
+        },
+        {
+          "blockNumber": 148203594,
+          "txHash": "0xc70b94046e0f824ebd5fe2815cdd5e2b6dc1d9be51ceb0d36f3c42ba6b94566d",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3788686.69874772
+        },
+        {
+          "blockNumber": 148203594,
+          "txHash": "0xc70b94046e0f824ebd5fe2815cdd5e2b6dc1d9be51ceb0d36f3c42ba6b94566d",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3786839.74653594
+        },
+        {
+          "blockNumber": 148210302,
+          "txHash": "0x3d63a7585874afc7beaf69b70663c3744e10c9dbbb9ffea4422be69dd151ee43",
+          "from": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "to": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "amountTokens": 3733108.37740309
+        },
+        {
+          "blockNumber": 148210302,
+          "txHash": "0x3d63a7585874afc7beaf69b70663c3744e10c9dbbb9ffea4422be69dd151ee43",
+          "from": "0x10cc6bd38112cac182db90b6a71d8bb5939526ba",
+          "to": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "amountTokens": 3732956.14595829
+        }
+      ],
+      "largeTransferScanBlocks": 12001,
+      "largeTransferQuality": "partial"
+    },
+    "security": {
+      "factoryOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "hookOwner": "0x263ed295dafae1d9aadd6e56c4b6f9f38ee019dd",
+      "sweepOperator": "0xa1018c1d9655292a2de0f7dea9a0f848eaa8ca83",
+      "feePolicy": {
+        "protocolFeeRecipient": "0x31ea5b453a6cd60f36203830de046ff32dec2cdb",
+        "protocolFeeShareBps": 3000,
+        "buybackBurnBps": 5000,
+        "hookFeeBps": 100,
+        "maxInternalPriceImpactBps": 300
+      },
+      "auditStatus": "未发现官方正式审计报告",
+      "auditReviewedAt": "2026-09-07",
+      "auditEvidenceUrl": "https://github.com/ponsdotdev/ponsfamily",
+      "regionStatus": "需要逐地区法律复核；站点可访问性不代表合规可用",
+      "regionEvidenceUrl": "https://docs.ponsfamily.com/"
+    },
+    "decision": {
+      "status": "event_watch",
+      "label": "事件驱动观察",
+      "coveragePct": 50,
+      "coveredRequiredMetrics": 8,
+      "totalRequiredMetrics": 16,
+      "dimensions": {
+        "valueCapture": {
+          "state": "unknown",
+          "label": "价值捕获",
+          "reasons": [
+            "7日协议收入环比减少 15.3%",
+            "30日协议收入较前窗减少 55.2%",
+            "尚无可归因到协议路径的 PONS 回购金额",
+            "死地址较上次增加 258,020 PONS，但归因仍待验证"
+          ]
+        },
+        "retention": {
+          "state": "unknown",
+          "label": "留存与质量",
+          "reasons": [
+            "creator 复发、毕业 D7 留存或项目集中度仍缺实时可比数据"
+          ]
+        },
+        "security": {
+          "state": "not_improving",
+          "label": "安全与治理",
+          "reasons": [
+            "权限地址稳定，但仍未发现官方正式审计报告"
+          ]
+        },
+        "liquidity": {
+          "state": "unknown",
+          "label": "流动性",
+          "reasons": [
+            "仅部分市场可用，已观察深度约 $1,656，不据此触发硬阈值",
+            "需要次日快照与项目集中度数据才能判断改善"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "severity": "high",
+          "code": "V2_CAPTURE_GAP",
+          "title": "V2 增长没有直接回流 PONS",
+          "detail": "V2 已贡献多数协议收入，但当前未观察到 V2 对 PONS 持有人的直接收入。"
+        },
+        {
+          "severity": "medium",
+          "code": "LOW_COVERAGE",
+          "title": "关键指标覆盖不足",
+          "detail": "当前覆盖 50%，未达到升级阈值。"
+        }
+      ]
+    }
   }
 ]
